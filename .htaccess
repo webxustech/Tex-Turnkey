@@ -1,0 +1,8 @@
+# Prevent access to sensitive configuration files
+<FilesMatch "^\.env|composer\.json|composer\.lock|package\.json|package-lock\.json|\.git|\.gitignore">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Optional: Disable directory browsing globally
+Options -Indexes
